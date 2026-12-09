@@ -288,7 +288,7 @@ Observed repeatedly in submissions:
 - NVIDIA CUDA C++ Programming Guide — "Occupancy" and
   `__launch_bounds__` sections (§5.2.3, §14.4.3), and per-SM
   resource tables in Appendix K.
-  <https://docs.nvidia.com/cuda/cuda-c-programming-guide/>
+  <http://web.archive.org/web/20261101143446/https://docs.nvidia.com/cuda/cuda-c-programming-guide/>
 - NVIDIA CUDA Runtime API — `cudaOccupancyMaxActiveBlocksPerMultiprocessor`,
   `cudaOccupancyMaxPotentialBlockSize`, `cudaGetDeviceProperties`.
   <https://docs.nvidia.com/cuda/cuda-runtime-api/>
@@ -297,7 +297,7 @@ Observed repeatedly in submissions:
   <https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/>
 - CUDA Occupancy Calculator documentation (API-based replacement
   for the historical spreadsheet).
-  <https://docs.nvidia.com/cuda/cuda-occupancy-calculator/>
+  <http://web.archive.org/web/20230521103807/https://docs.nvidia.com/cuda/cuda-occupancy-calculator/>
 
 **Local exercise context:**
 
