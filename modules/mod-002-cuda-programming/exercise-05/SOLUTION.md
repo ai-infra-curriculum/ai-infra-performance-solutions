@@ -379,7 +379,7 @@ Observed repeatedly in submissions:
   <https://pytorch.org/cppdocs/>
 - NVIDIA CUDA C++ Programming Guide — stream semantics and
   kernel launch parameters (third and fourth `<<<>>>` arguments).
-  <https://docs.nvidia.com/cuda/cuda-c-programming-guide/>
+  <http://web.archive.org/web/20261101143446/https://docs.nvidia.com/cuda/cuda-c-programming-guide/>
 - NVIDIA CUDA Runtime API — `cudaStream_t` behaviour and
   stream/event interaction.
   <https://docs.nvidia.com/cuda/cuda-runtime-api/>
