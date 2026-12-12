@@ -313,7 +313,7 @@ Observed repeatedly in submissions:
 
 - NVIDIA CUDA C++ Programming Guide — kernel launch semantics,
   `__restrict__`, built-in vector types, memory throughput
-  guidance. <https://docs.nvidia.com/cuda/cuda-c-programming-guide/>
+  guidance. <http://web.archive.org/web/20261101143446/https://docs.nvidia.com/cuda/cuda-c-programming-guide/>
 - NVIDIA CUDA Runtime API — `cudaMalloc`, `cudaMemset`,
   `cudaEventRecord`, `cudaEventElapsedTime` (authoritative on
   alignment and timing behaviour).
